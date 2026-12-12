@@ -10,15 +10,15 @@ The desktop app is the same editor as the browser version at [pixel-shader.com](
 
 Get the latest build from the [Releases page](https://github.com/emiltracht/pixel-shader-desktop/releases/latest):
 
-- **macOS** (Apple Silicon and Intel): `Pixel-Shader-<version>-universal.dmg`
-- **Windows**: `Pixel-Shader-<version>-x64.exe`
+- **macOS** (Apple Silicon and Intel): `Pixel-Shader-universal.dmg`
+- **Windows**: `Pixel-Shader-x64.exe`
 - **Linux**: `Pixel-Shader-x86_64.AppImage` (make it executable, then run it)
 
 ### Unsigned app warnings
 
 The app is not signed yet, so your OS may warn you the first time you open it.
 
-- **macOS**: Right-click the app and choose **Open**, or go to **System Settings → Privacy & Security → Open Anyway**. If macOS says the app is damaged, run this once in Terminal:
+- **macOS**: Open the app once, then go to **System Settings → Privacy & Security** and click **Open Anyway** next to Pixel Shader. (Right-click → Open no longer does this on macOS 15 and later.) If macOS says the app is damaged, run this once in Terminal instead:
   ```sh
   xattr -cr "/Applications/Pixel Shader.app"
   ```
